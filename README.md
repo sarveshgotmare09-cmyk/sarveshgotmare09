@@ -63,11 +63,11 @@
 ## 📊 GitHub Statistics
 
 <p align=“center”>
-  <img src=“https://github-readme-stats.vercel.app/api?username=yashaswi2606&show_icons=true&theme=tokyonight” />
+  <img src=“https://github-readme-stats.vercel.app/api?username=sarveshgotmare09&show_icons=true&theme=tokyonight” />
 </p>
 
 <p align=“center”>
-  <img src=“https://github-readme-stats.vercel.app/api/top-langs/?username=yashaswi2606&layout=compact&theme=tokyonight” />
+  <img src=“https://github-readme-stats.vercel.app/api/top-langs/?username=sarveshgotmare09&layout=compact&theme=tokyonight” />
 </p>
 
 
