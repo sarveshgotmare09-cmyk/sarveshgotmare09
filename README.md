@@ -1,4 +1,5 @@
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:7041a6,100:c084fc&height=200&section=header&text=Sarvesh&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Dream%20%7C%20Code%20%7C%20Create&descAlignY=60&descSize=18"/>
 
 
 # Hi 👋, I'm Sarvesh
