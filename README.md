@@ -1,9 +1,9 @@
 
+
 <p align="center">
-  <img src="profile-banner.png" width="100%" alt="GitHub Profile Banner">
+  <img src="./profile-banner.png" width="100%" alt="Sarvesh GitHub Banner">
 </p>
 
----
 
 # Hi 👋, I'm Sarvesh
 
