@@ -1,4 +1,10 @@
 
+<p align="center">
+  <img src="profile-banner.png" width="100%" alt="GitHub Profile Banner">
+</p>
+
+---
+
 # Hi 👋, I'm Sarvesh
 
 ### 🎓 Computer Science Student | Aspiring Software Developer
